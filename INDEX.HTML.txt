@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RJ Viraj - Media Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* General */
+* { box-sizing: border-box; margin:0; padding:0; }
+body { font-family: 'Roboto', sans-serif; background:#0d0d0d; color:#fff; overflow-x:hidden;}
+a { text-decoration:none; color:#00ffff; transition:0.3s;}
+a:hover { color:#ff00ff; }
+
+/* Header / Hero */
+header { position:relative; height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; background:linear-gradient(135deg, #0d0d0d, #111111); overflow:hidden; }
+header h1 { font-size:3rem; color:#00ffff; animation: fadeInDown 1s ease forwards; }
+header p { font-size:1.2rem; color:#ccc; margin-top:10px; animation: fadeInUp 1s ease forwards; }
+header .social-links { margin-top:20px; display:flex; gap:15px; animation: fadeInUp 1.5s ease forwards; }
+header .social-links a { font-weight:bold; border:1px solid #00ffff; padding:8px 15px; border-radius:8px; }
+
+@keyframes fadeInDown { from { opacity:0; transform:translateY(-30px);} to { opacity:1; transform:translateY(0);} }
+@keyframes fadeInUp { from { opacity:0; transform:translateY(30px);} to { opacity:1; transform:translateY(0);} }
+
+/* Sections */
+section { padding:80px 20px; max-width:1200px; margin:auto; }
+h2 { text-align:center; font-size:2.5rem; margin-bottom:40px; color:#00ffff; }
+
+/* Services */
+.services { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:30px; }
+.service-card { background:#1a1a1a; padding:30px; border-radius:15px; text-align:center; transition: transform 0.3s, box-shadow 0.3s; }
+.service-card:hover { transform: translateY(-10px); box-shadow: 0 10px 20px rgba(0,255,255,0.3); }
+.service-card h3 { margin-bottom:10px; color:#00ffff; }
+
+/* Gallery */
+.gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; }
+.gallery img { width:100%; border-radius:10px; cursor:pointer; transition: transform 0.3s; }
+.gallery img:hover { transform: scale(1.05); }
+
+/* Lightbox */
+#lightbox { display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.95); justify-content:center; align-items:center; z-index:1000; }
+#lightbox img { max-width:90%; max-height:80%; border-radius:10px; }
+
+/* Videos */
+.videos { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px; }
+.videos iframe { width:100%; border-radius:10px; }
+
+/* Audio / Voice Samples */
+.audio-samples { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+.audio-sample { background:#1a1a1a; padding:20px; border-radius:10px; text-align:center; }
+
+/* Contact */
+.contact-form { display:flex; flex-direction:column; max-width:500px; margin:auto; gap:15px; }
+.contact-form input, .contact-form textarea, .contact-form button { padding:12px; border-radius:8px; border:none; font-size:1rem; }
+.contact-form button { background:#00ffff; color:#000; font-weight:bold; cursor:pointer; transition:0.3s;}
+.contact-form button:hover { background:#ff00ff; color:#fff; }
+
+/* Footer */
+footer { background:#111; text-align:center; padding:20px; }
+.social-icons { margin-top:15px; display:flex; justify-content:center; gap:15px; }
+</style>
+</head>
+<body>
+
+<!-- Hero Section -->
+<header>
+<h1>Hi, I’m RJ Viraj</h1>
+<p>Voice that Connects, Stories that Inspire<br>RJ | Anchor | Voice Artist | Host | Storyteller</p>
+<div class="social-links">
+<a href="https://instagram.com/rj_virajrajput" target="_blank">Instagram</a>
+<a href="https://www.youtube.com/channel/UCnDZMpIx-VVR6ENmUx-8rBA" target="_blank">YouTube</a>
+</div>
+</header>
+
+<!-- About Me -->
+<section id="about">
+<h2>About Me</h2>
+<p>Hello! I am RJ Viraj, a passionate Radio Jockey, Anchor, and Voice Artist. From hosting events to creating engaging content and bringing stories to life with my voice, I strive to inspire and connect with my audience. Welcome to my personal media portfolio!</p>
+</section>
+
+<!-- Services -->
+<section id="services">
+<h2>What I Do</h2>
+<div class="services">
+<div class="service-card"><h3>Radio Jockey</h3><p>Engaging radio shows and interactive sessions.</p></div>
+<div class="service-card"><h3>Anchoring / Host</h3><p>Events, corporates, college fests, and live shows.</p></div>
+<div class="service-card"><h3>Voice Over</h3><p>Professional voice recordings for ads, promos, and content.</p></div>
+<div class="service-card"><h3>Content Creation</h3><p>Creative media content including podcasts and videos.</p></div>
+</div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery">
+<h2>Gallery</h2>
+<div class="gallery">
+<img src="https://via.placeholder.com/400x300?text=Photo1" alt="Gallery 1">
+<img src="https://via.placeholder.com/400x300?text=Photo2" alt="Gallery 2">
+<img src="https://via.placeholder.com/400x300?text=Photo3" alt="Gallery 3">
+<img src="https://via.placeholder.com/400x300?text=Photo4" alt="Gallery 4">
+<img src="https://via.placeholder.com/400x300?text=Photo5" alt="Gallery 5">
+<img src="https://via.placeholder.com/400x300?text=Photo6" alt="Gallery 6">
+</div>
+</section>
+<div id="lightbox"><img src="" alt="Gallery"></div>
+
+<!-- Videos -->
+<section id="videos">
+<h2>Videos</h2>
+<div class="videos">
+<iframe src="https://www.youtube.com/embed?listType=user_uploads&list=UCnDZMpIx-VVR6ENmUx-8rBA" frameborder="0" allowfullscreen></iframe>
+</div>
+</section>
+
+<!-- Voice Samples -->
+<section id="voice">
+<h2>Voice Samples</h2>
+<div class="audio-samples">
+<div class="audio-sample">
+<p>Intro Voice</p>
+<audio controls src="sample1.mp3"></audio>
+</div>
+<div class="audio-sample">
+<p>Ad Voice</p>
+<audio controls src="sample2.mp3"></audio>
+</div>
+</div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+<h2>Contact Me</h2>
+<p>Email: <a href="mailto:rjvirajrajput@gmail.com">rjvirajrajput@gmail.com</a> | Phone: +91 6280260026</p>
+<div class="contact-form">
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea rows="5" placeholder="Your Message"></textarea>
+<button>Send Message</button>
+</div>
+<div class="social-icons">
+<a href="https://instagram.com/rj_virajrajput" target="_blank">Instagram</a>
+<a href="https://www.youtube.com/channel/UCnDZMpIx-VVR6ENmUx-8rBA" target="_blank">YouTube</a>
+</div>
+</section>
+
+<!-- Footer -->
+<footer>
+<p>&copy; 2025 RJ Viraj. All Rights Reserved.</p>
+</footer>
+
+<script>
+// Lightbox
+const galleryImages = document.querySelectorAll('.gallery img');
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = lightbox.querySelector('img');
+galleryImages.forEach(img => {
+img.addEventListener('click', () => {
+lightbox.style.display = 'flex';
+lightboxImg.src = img.src;
+});
+});
+lightbox.addEventListener('click', () => { lightbox.style.display = 'none'; });
+</script>
+</body>
+</html>
